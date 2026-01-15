@@ -1,0 +1,25 @@
+# NER Model Configuration
+ner_model:
+  base_model: "dmis-lab/biobert-base-cased-v1.1"
+  model_path: "./ner_biobert_final"
+  max_length: 512
+  
+# Relation Extraction Configuration  
+re_model:
+  base_model: "dmis-lab/biobert-base-cased-v1.1"
+  model_path: "./models/re_biobert"
+  max_length: 512
+  
+# Training Configuration
+training:
+  batch_size: 16
+  learning_rate: 2e-5
+  num_epochs: 3
+  warmup_steps: 500
+  weight_decay: 0.01
+  
+# Inference Configuration
+inference:
+  batch_size: 8
+  use_gpu: true
+  confidence_threshold: 0.5
