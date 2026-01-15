@@ -1,0 +1,74 @@
+Title: BRCA1 and BRCA2 Genes in Hereditary Breast and Ovarian Cancer
+
+Abstract:
+BRCA1 and BRCA2 are tumor suppressor genes that play critical roles in DNA repair
+through homologous recombination. Mutations in these genes significantly increase
+the risk of breast and ovarian cancer.
+
+Gene Function:
+BRCA1 and BRCA2 proteins are essential for maintaining genomic stability. They
+participate in DNA double-strand break repair via the homologous recombination
+pathway. Loss of function mutations impair DNA repair capacity, leading to genomic
+instability and cancer predisposition.
+
+Clinical Impact:
+Women with pathogenic BRCA1 mutations have a 55-72% lifetime risk of developing
+breast cancer and a 39-44% risk of ovarian cancer. For BRCA2 mutation carriers,
+the risks are 45-69% for breast cancer and 11-17% for ovarian cancer. Men with
+BRCA2 mutations also have increased risk of breast and prostate cancer.
+
+Common Mutations:
+Several founder mutations are prevalent in specific populations:
+- BRCA1 185delAG mutation in Ashkenazi Jewish population
+- BRCA1 5382insC mutation in Eastern European populations
+- BRCA2 6174delT mutation affecting protein truncation
+
+Genetic Testing:
+Next-generation sequencing enables comprehensive analysis of BRCA1 and BRCA2 genes.
+Testing is recommended for individuals with:
+- Personal history of early-onset breast cancer
+- Family history of breast or ovarian cancer
+- Triple-negative breast cancer
+- Male breast cancer
+
+Therapeutic Implications:
+PARP Inhibitors:
+Olaparib, rucaparib, and niraparib are poly(ADP-ribose) polymerase (PARP)
+inhibitors approved for BRCA-mutated cancers. These drugs exploit synthetic
+lethality, as BRCA-deficient cells cannot repair DNA damage caused by PARP
+inhibition, leading to cell death.
+
+Platinum-Based Chemotherapy:
+BRCA-mutated tumors are particularly sensitive to platinum agents such as cisplatin
+and carboplatin. These drugs induce DNA crosslinks that require BRCA-mediated
+repair mechanisms.
+
+Preventive Strategies:
+Risk-reducing interventions for BRCA mutation carriers include:
+- Prophylactic bilateral mastectomy (reduces breast cancer risk by >90%)
+- Prophylactic salpingo-oophorectomy (reduces ovarian cancer risk by 80-96%)
+- Enhanced surveillance with MRI screening
+- Chemoprevention with tamoxifen or raloxifene
+
+TP53 Interactions:
+BRCA1 interacts with TP53 (p53) in cell cycle checkpoint control and apoptosis.
+Concurrent mutations in BRCA1 and TP53 result in particularly aggressive cancers
+with poor prognosis. The p53 protein regulates BRCA1 expression, creating a
+critical link between these tumor suppressor pathways.
+
+Emerging Research:
+Current research focuses on:
+- Identifying additional genetic modifiers that influence BRCA-related cancer risk
+- Developing biomarkers to predict PARP inhibitor response
+- Understanding mechanisms of PARP inhibitor resistance
+- Exploring combination therapies with immunotherapy
+
+PTEN and BRCA Pathways:
+PTEN loss can coexist with BRCA mutations, affecting PI3K/AKT signaling and
+treatment response. Tumors with both BRCA and PTEN alterations may benefit from
+combined PARP and PI3K inhibition.
+
+Conclusion:
+BRCA1 and BRCA2 mutations represent one of the most well-characterized hereditary
+cancer syndromes. Understanding these genes has led to personalized prevention
+strategies and targeted therapies, exemplifying precision medicine in oncology.

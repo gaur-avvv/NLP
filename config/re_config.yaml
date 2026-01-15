@@ -1,0 +1,41 @@
+model:
+  name: "dmis-lab/biobert-base-cased-v1.1"
+  type: "sequence-classification"
+  num_labels: 9
+
+training:
+  output_dir: "./models/re_biobert"
+  learning_rate: 2.0e-5
+  per_device_train_batch_size: 16
+  per_device_eval_batch_size: 16
+  num_train_epochs: 10
+  weight_decay: 0.01
+  save_total_limit: 3
+  fp16: true
+  eval_strategy: "epoch"
+  save_strategy: "epoch"
+  load_best_model_at_end: true
+  metric_for_best_model: "f1"
+
+relation_types:
+  - "GENE-MUTATION"
+  - "MUTATION-DISEASE"
+  - "GENE-DISEASE"
+  - "DRUG-DISEASE"
+  - "GENE-PROTEIN"
+  - "PROTEIN-DISEASE"
+  - "DRUG-GENE"
+  - "PROTEIN-PROTEIN"
+  - "NO_RELATION"
+
+entity_pairs:
+  max_distance: 100  # Maximum token distance between entities
+  valid_pairs:
+    - ["GENE", "MUT"]
+    - ["MUT", "DISEASE"]
+    - ["GENE", "DISEASE"]
+    - ["DRUG", "DISEASE"]
+    - ["GENE", "PROCESS"]
+    - ["PROCESS", "DISEASE"]
+    - ["DRUG", "GENE"]
+    - ["PROCESS", "PROCESS"]
