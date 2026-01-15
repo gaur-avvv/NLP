@@ -1,0 +1,44 @@
+{
+  "entity_types": [
+    "O",
+    "B-GENE",
+    "I-GENE",
+    "B-MUT",
+    "I-MUT",
+    "B-DISEASE",
+    "I-DISEASE",
+    "B-DRUG",
+    "I-DRUG",
+    "B-PROCESS",
+    "I-PROCESS"
+  ],
+  "relation_types": [
+    "GENE-MUTATION",
+    "MUTATION-DISEASE",
+    "GENE-DISEASE",
+    "DRUG-DISEASE",
+    "GENE-PROTEIN",
+    "PROTEIN-DISEASE",
+    "DRUG-GENE",
+    "PROTEIN-PROTEIN",
+    "NO_RELATION"
+  ],
+  "entity_type_descriptions": {
+    "GENE": "Genes (e.g., BRAF, TP53, EGFR)",
+    "MUT": "Genetic mutations (e.g., V600E, R273H)",
+    "DISEASE": "Diseases and conditions (e.g., melanoma, cancer)",
+    "DRUG": "Drugs and treatments (e.g., vemurafenib, cisplatin)",
+    "PROCESS": "Biological processes (e.g., apoptosis, protein folding)"
+  },
+  "relation_descriptions": {
+    "GENE-MUTATION": "Gene has mutation",
+    "MUTATION-DISEASE": "Mutation causes disease",
+    "GENE-DISEASE": "Gene associated with disease",
+    "DRUG-DISEASE": "Drug treats disease",
+    "GENE-PROTEIN": "Gene encodes protein",
+    "PROTEIN-DISEASE": "Protein involved in disease",
+    "DRUG-GENE": "Drug targets gene",
+    "PROTEIN-PROTEIN": "Protein-protein interaction",
+    "NO_RELATION": "No relationship between entities"
+  }
+}

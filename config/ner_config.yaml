@@ -1,0 +1,28 @@
+model:
+  name: "dmis-lab/biobert-base-cased-v1.1"
+  type: "token-classification"
+  num_labels: 11
+
+training:
+  output_dir: "./models/ner_biobert"
+  learning_rate: 3.0e-5
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  num_train_epochs: 5
+  weight_decay: 0.01
+  save_total_limit: 2
+  fp16: true
+  eval_strategy: "epoch"
+
+labels:
+  - "O"
+  - "B-GENE"
+  - "I-GENE"
+  - "B-MUT"
+  - "I-MUT"
+  - "B-DISEASE"
+  - "I-DISEASE"
+  - "B-DRUG"
+  - "I-DRUG"
+  - "B-PROCESS"
+  - "I-PROCESS"
