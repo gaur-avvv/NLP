@@ -1,0 +1,52 @@
+{
+  "label_list": [
+    "O",
+    "B-GENE",
+    "I-GENE",
+    "B-MUT",
+    "I-MUT",
+    "B-DISEASE",
+    "I-DISEASE",
+    "B-DRUG",
+    "I-DRUG",
+    "B-PROCESS",
+    "I-PROCESS"
+  ],
+  "id2label": {
+    "0": "O",
+    "1": "B-GENE",
+    "2": "I-GENE",
+    "3": "B-MUT",
+    "4": "I-MUT",
+    "5": "B-DISEASE",
+    "6": "I-DISEASE",
+    "7": "B-DRUG",
+    "8": "I-DRUG",
+    "9": "B-PROCESS",
+    "10": "I-PROCESS"
+  },
+  "label2id": {
+    "O": 0,
+    "B-GENE": 1,
+    "I-GENE": 2,
+    "B-MUT": 3,
+    "I-MUT": 4,
+    "B-DISEASE": 5,
+    "I-DISEASE": 6,
+    "B-DRUG": 7,
+    "I-DRUG": 8,
+    "B-PROCESS": 9,
+    "I-PROCESS": 10
+  },
+  "relation_types": [
+    "GENE-MUTATION",
+    "MUTATION-DISEASE",
+    "GENE-DISEASE",
+    "DRUG-DISEASE",
+    "GENE-PROTEIN",
+    "PROTEIN-DISEASE",
+    "DRUG-GENE",
+    "PROTEIN-PROTEIN",
+    "NO_RELATION"
+  ]
+}

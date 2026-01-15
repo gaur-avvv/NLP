@@ -1,0 +1,14 @@
+transformers>=4.30.0
+torch>=2.0.0
+datasets>=2.14.0
+evaluate>=0.4.0
+seqeval
+pandas
+numpy
+networkx>=3.0
+gradio>=4.0.0
+plotly>=5.14.0
+matplotlib
+seaborn
+scikit-learn
+tqdm
