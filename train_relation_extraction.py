@@ -27,8 +27,8 @@ def load_config(config_path="./config/re_config.yaml"):
         import yaml
         with open(config_path, 'r') as f:
             return yaml.safe_load(f)
-    except:
-        # Return default config if YAML not available
+    except (ImportError, FileNotFoundError, Exception):
+        # Return default config if YAML not available or file not found
         return {
             "model": {"name": "dmis-lab/biobert-base-cased-v1.1"},
             "training": {

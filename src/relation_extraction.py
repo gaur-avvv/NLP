@@ -255,15 +255,19 @@ class RelationExtractor:
         """
         # Calculate distance between entities
         e1_start = e1.get("start", 0)
+        e1_end = e1.get("end", e1_start)
         e2_start = e2.get("start", 0)
+        e2_end = e2.get("end", e2_start)
         distance = abs(e2_start - e1_start)
         
         # Entity types
         e1_type = e1.get("type", "").replace("B-", "").replace("I-", "")
         e2_type = e2.get("type", "").replace("B-", "").replace("I-", "")
         
-        # Context features
-        words_between = text[min(e1_start, e2_start):max(e1_start, e2_start)].split()
+        # Context features - get text between entities (excluding the entities themselves)
+        start_pos = min(e1_end, e2_end)
+        end_pos = max(e1_start, e2_start)
+        words_between = text[start_pos:end_pos].split() if start_pos < end_pos else []
         
         return {
             "distance": distance,

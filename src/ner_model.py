@@ -107,8 +107,14 @@ class BioNERModel:
         # Post-process entities
         processed_entities = []
         for ent in entities:
+            # Use tokenizer to properly decode subword tokens
+            entity_text = ent["word"]
+            # The aggregation_strategy="simple" already handles subword merging
+            # but we ensure clean text
+            entity_text = entity_text.strip()
+            
             entity_dict = {
-                "text": ent["word"].replace("##", ""),  # Remove subword markers
+                "text": entity_text,
                 "type": ent["entity_group"],
                 "start": ent["start"],
                 "end": ent["end"],
